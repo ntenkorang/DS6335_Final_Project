@@ -1,0 +1,27 @@
+# Generated database files
+*.duckdb
+*.duckdb.wal
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Secrets and credentials
+.env
+.env.*
+.Renviron
+credentials.json
+secrets/
+*.pem
+*.key
