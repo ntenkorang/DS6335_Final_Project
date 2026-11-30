@@ -1,4 +1,3 @@
-
 library(DBI)
 library(duckdb)
 
@@ -9,7 +8,7 @@ con <- dbConnect(
 )
 
 #===============================================================================
-#SECTION A
+# SECTION B: SQL Queries in R
 #===============================================================================
 cat("\nB(a): Table names\n")
 
@@ -275,7 +274,7 @@ print(DBI::dbGetQuery(con, "
 "))
 
 #===============================================================================
-#SECTION C # SECTION C: SQL Editing Commands
+# SECTION C: SQL Editing Commands
 #===============================================================================
 
 cat("\nC.1: Create action_log table\n")
@@ -433,13 +432,8 @@ cat("\nSection C validation passed.\n")
 
 
 #===============================================================================
-# Close the database connection
-DBI::dbDisconnect(con, shutdown = TRUE)
-
-cat("\nAnalysis completed successfully.\n")
-
+# SECTION D: Supporting Queries (no model fitting)
 #===============================================================================
-
 cat("\nD: Patient-level missing data\n")
 
 print(DBI::dbGetQuery(con, "
@@ -494,3 +488,10 @@ print(DBI::dbGetQuery(con, "
   WHERE status IN ('Completed', 'Missed');
 "))
 #===============================================================================
+# Close the database connection
+DBI::dbDisconnect(con, shutdown = TRUE)
+
+cat("\nAnalysis completed successfully.\n")
+
+#===============================================================================
+
